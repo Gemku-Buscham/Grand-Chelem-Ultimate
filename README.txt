@@ -31,3 +31,31 @@ END-OF-SEASON AWARDS UPDATE
 - Includes championship, wins, podiums, consistency and several Easter-egg awards.
 - Award history is stored in the local career save and JSON export.
 - Browser and Android WebView game HTML files are synchronized.
+
+
+GAMEPLAY EXPANSION MILESTONE
+- Added selectable Driver, Manager and Combined career modes.
+- Added career identity, manager profile progression and season history.
+- Added Track Studio: create, edit, delete and add circuits to the calendar.
+- Track grip, tyre abrasion, overtaking, aerodynamic demand and weather now affect simulation.
+- Added trait laboratory with built-in effects and custom trait creation.
+- Trait effects influence race pace, wet-weather performance, qualifying, tyre wear, starts, overtaking, defence, restarts and other simulation factors.
+- Added race strategy controls for tyres, aggression, fuel load, pit plan and weather.
+- Added AI opponents, mechanical failure probability, morale changes and season progression.
+- Updated save schema to version 2 with backward-compatible migration and JSON import/export.
+- Browser and Android WebView HTML files are synchronized.
+
+LIMITATIONS / NEXT MILESTONE
+- Historical F1 season browsing remains an archive layer; it does not automatically populate fully verified historical playable grids.
+- F4 series currently have series profiles, not verified year-by-year complete entries/results.
+- Circuit geometry editor, multi-class race engine, full staff/recruitment system, contract market, and live race lap-by-lap interface remain future work.
+- Current race simulation is a strategic result simulation, not a real-time physics simulation.
+
+
+LOCAL FILE EDITING UPDATE
+- Full project source remains unpacked and editable in UGCH_Standalone.
+- Added game-data/editable-game-data.json starter content pack and game-data/README.md.
+- Added Super Editor data-pack export/import/template actions.
+- Added Android Storage Access Framework document open/save integration; users can choose JSON files in Downloads/Documents without broad storage permission.
+- Added LOCAL_EDITING_GUIDE.md documenting source and data files.
+- Root browser HTML and Android bundled HTML are synchronized.
