@@ -23,3 +23,11 @@ SCOPE
 This is a playable prototype: team management, driver roster/traits, car and powertrain development,
 race simulation, standings, finances, and JSON save import/export. This original standalone implementation
 uses no Project Ignis code or assets.
+
+
+END-OF-SEASON AWARDS UPDATE
+- Awards ceremony appears after the final race of each season.
+- Awards are calculated from stored race results and driver traits.
+- Includes championship, wins, podiums, consistency and several Easter-egg awards.
+- Award history is stored in the local career save and JSON export.
+- Browser and Android WebView game HTML files are synchronized.
